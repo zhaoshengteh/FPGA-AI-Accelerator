@@ -1,0 +1,7 @@
+build_quartus*/
+results/*.vvp
+results/vec_*.txt
+*.log
+*.jou
+__pycache__/
+*.pyc
