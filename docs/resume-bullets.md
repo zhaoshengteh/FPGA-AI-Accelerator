@@ -1,0 +1,5 @@
+# Resume Bullet Points — FPGA AI Hardware Accelerator (Flagship)
+
+- Architected and verified a parameterized INT8×INT8→INT32 matrix multiplication and fused-ReLU AI hardware accelerator in SystemVerilog featuring AMBA AXI4-Lite control registers, stall/backpressure-safe AXI4-Stream data interfaces, and three selectable compute engines (Sequential 1-PE, Parallel 8-PE, and Pipelined Parallel 8-PE).
+- Built an automated Python/NumPy golden reference and verification framework validating 1,572/1,572 bit-exact checks across random, non-square, INT8 min/max, randomized AXI-Stream stall/backpressure, reset recovery, and INT32 overflow tests with zero Verilator `-Wall` lint warnings.
+- Synthesized, placed, and timing-analyzed all three microarchitectures in Intel Quartus Prime 18.1 on Cyclone IV E (`EP4CE115F29C7`), proving that multiplier-stage pipelining increases Fmax by +21.6% (`62.66 → 76.19 MHz`) for +1.5% LEs (`18,153` LEs, 8 DSPs, 2,048 BRAM bits) to reach 1.084 INT8 GOPS—a 9.40× measured FPGA speedup over the sequential baseline.

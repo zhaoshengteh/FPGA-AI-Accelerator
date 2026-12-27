@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Sun Dec 27 15:18:12 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : ai_accel_seq
+Top-level Entity Name : ai_accel_top
+Family : Cyclone IV E
+Total logic elements : 18,139
+    Total combinational functions : 7,843
+    Dedicated logic registers : 10,511
+Total registers : 10511
+Total pins : 146
+Total virtual pins : 0
+Total memory bits : 2,048
+Embedded Multiplier 9-bit elements : 1
+Total PLLs : 0

@@ -1,0 +1,38 @@
+[
+  {
+    "arch_mode": 0,
+    "name": "Sequential (1 PE)",
+    "cycles_8x8": 576,
+    "cycles_16x16": 4352,
+    "pass_cnt": 524,
+    "fail_cnt": 0,
+    "macs_per_cyc_8x8": 0.889,
+    "macs_per_cyc_16x16": 0.941,
+    "speedup_8x8": 1.0,
+    "speedup_16x16": 1.0
+  },
+  {
+    "arch_mode": 1,
+    "name": "Parallel (8 PEs)",
+    "cycles_8x8": 72,
+    "cycles_16x16": 544,
+    "pass_cnt": 524,
+    "fail_cnt": 0,
+    "macs_per_cyc_8x8": 7.111,
+    "macs_per_cyc_16x16": 7.529,
+    "speedup_8x8": 8.0,
+    "speedup_16x16": 8.0
+  },
+  {
+    "arch_mode": 2,
+    "name": "Pipelined Parallel (8 PEs)",
+    "cycles_8x8": 80,
+    "cycles_16x16": 576,
+    "pass_cnt": 524,
+    "fail_cnt": 0,
+    "macs_per_cyc_8x8": 6.4,
+    "macs_per_cyc_16x16": 7.111,
+    "speedup_8x8": 7.2,
+    "speedup_16x16": 7.56
+  }
+]
